@@ -2,7 +2,7 @@ repositories:
   src/agilex_piper_arm:
     type: git
     url: https://github.com/renesas-rdk/agilex_piper_arm.git
-    version: d9705de2fcd3ef843a8798fbbadc1c0268d67a80
+    version: dc1112c666451a0f9db108003c5a23b75c12a7da
   src/behavior_tree:
     type: git
     url: https://github.com/renesas-rdk/behavior_tree.git
@@ -18,23 +18,23 @@ repositories:
   src/foxglove_keypoint_publisher:
     type: git
     url: https://github.com/renesas-rdk/foxglove_keypoint_publisher.git
-    version: 30b52b8c64f2aeca651e7dbe2cfe91b7416f31a8
+    version: e3450f7daab2ce8183b0f470dd21cdfa520f8e25
   src/inspire_rh56e2_hand:
     type: git
     url: https://github.com/renesas-rdk/inspire_rh56e2_hand.git
-    version: 81bdb56a68b48b098e30f4dd516d0e6243733807
+    version: 0a6f864aff208c2d7609da38d7d7c7f0101f6bb3
   src/piper_arm_inspire_rh56e2_hand_bringup:
     type: git
     url: https://github.com/renesas-rdk/piper_arm_inspire_rh56e2_hand_bringup.git
-    version: 4ff81b583d911e4b78a7c76c8a604d136351ed2f
+    version: 27f2f61e6fd3e46096b97abea2d66893064c8f8a
   src/piper_arm_ruiyan_hand_bringup:
     type: git
     url: https://github.com/renesas-rdk/piper_arm_ruiyan_hand_bringup.git
-    version: 3bf9079df4565ac12a85da078df0697a9df0800a
+    version: a62e30942a10f1fa6731cfc67ab0333e3cdaae52
   src/rcar_model:
     type: git
     url: https://github.com/renesas-rdk/rcar_model.git
-    version: c47373004c0e5a840bbc8187db7b80f5e3e6b89e
+    version: de25e4ecb671549b490863148cc057b8df7d30f6
   src/rcar_object_detection:
     type: git
     url: https://github.com/renesas-rdk/rcar_object_detection.git
@@ -58,8 +58,8 @@ repositories:
   src/renesas_vision_based_grasping:
     type: git
     url: https://github.com/renesas-rdk/renesas_vision_based_grasping.git
-    version: 35b21591ddcad4a5f851fe4c44bd8ac0097009dd
+    version: ce4e365ca3e387679a52b23d82711d4e0e897bd2
   src/ruiyan_rh2_hand:
     type: git
     url: https://github.com/renesas-rdk/ruiyan_rh2_hand.git
-    version: fcc1de4c4ae5665519e948463d54f5c51d78f7e8
+    version: 3b1dfd2013bb4cef4b54303b7fcd3d2ab937c189

@@ -2,7 +2,7 @@ repositories:
   src/foxglove_keypoint_publisher:
     type: git
     url: https://github.com/renesas-rdk/foxglove_keypoint_publisher.git
-    version: 30b52b8c64f2aeca651e7dbe2cfe91b7416f31a8
+    version: e3450f7daab2ce8183b0f470dd21cdfa520f8e25
   src/rcar_mediapipe_hand:
     type: git
     url: https://github.com/renesas-rdk/rcar_mediapipe_hand.git
@@ -10,11 +10,11 @@ repositories:
   src/rcar_model:
     type: git
     url: https://github.com/renesas-rdk/rcar_model.git
-    version: c47373004c0e5a840bbc8187db7b80f5e3e6b89e
+    version: de25e4ecb671549b490863148cc057b8df7d30f6
   src/rcar_pose_estimation:
     type: git
     url: https://github.com/renesas-rdk/rcar_pose_estimation.git
-    version: 170d7462d058708e031821582717833d57923825
+    version: 104158df6e2b220c4b05eaeb1a3ee253e7ac4934
   src/rcar_yolox:
     type: git
     url: https://github.com/renesas-rdk/rcar_yolox.git

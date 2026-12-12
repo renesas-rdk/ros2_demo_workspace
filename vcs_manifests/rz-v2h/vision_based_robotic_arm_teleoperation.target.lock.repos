@@ -2,11 +2,11 @@ repositories:
   src/agilex_piper_arm:
     type: git
     url: https://github.com/renesas-rdk/agilex_piper_arm.git
-    version: d9705de2fcd3ef843a8798fbbadc1c0268d67a80
+    version: dc1112c666451a0f9db108003c5a23b75c12a7da
   src/arm_hand_control:
     type: git
     url: https://github.com/renesas-rdk/arm_hand_control.git
-    version: e7bc3e1bc741b025ae956431b07217f4aeb99ffd
+    version: b3beebe28a9295bece6fbf99d4761f223d2fb7d6
   src/cartesian_controllers:
     type: git
     url: https://github.com/renesas-rdk/cartesian_controllers.git
@@ -18,11 +18,11 @@ repositories:
   src/foxglove_keypoint_publisher:
     type: git
     url: https://github.com/renesas-rdk/foxglove_keypoint_publisher.git
-    version: 30b52b8c64f2aeca651e7dbe2cfe91b7416f31a8
+    version: e3450f7daab2ce8183b0f470dd21cdfa520f8e25
   src/inspire_rh56_hand:
     type: git
     url: https://github.com/renesas-rdk/inspire_rh56_hand.git
-    version: 63be2c44440b7717d111e5176a1dff4d02a98dda
+    version: 78b644cba087c399021d7c614e3d697e66ddb8f7
   src/piper_arm_inspire_hand_bringup:
     type: git
     url: https://github.com/renesas-rdk/piper_arm_inspire_hand_bringup.git
@@ -34,7 +34,7 @@ repositories:
   src/rzv_hrnetv2:
     type: git
     url: https://github.com/renesas-rdk/rzv_hrnetv2.git
-    version: 4c8d80c421511193276d1c529a6c8ab574e031ee
+    version: cf676a70c864ae6f105a1d32e727b8840b2c64d1
   src/rzv_mediapipe:
     type: git
     url: https://github.com/renesas-rdk/rzv_mediapipe.git
@@ -42,7 +42,7 @@ repositories:
   src/rzv_model:
     type: git
     url: https://github.com/renesas-rdk/rzv_model.git
-    version: b094772685485620e94fba7316b9bc075518c83c
+    version: 13f0d553677d01694b79c8bdd3264a9de224c940
   src/rzv_playground:
     type: git
     url: https://github.com/renesas-rdk/rzv_playground.git
@@ -50,7 +50,7 @@ repositories:
   src/rzv_pose_estimation:
     type: git
     url: https://github.com/renesas-rdk/rzv_pose_estimation.git
-    version: 1bea087603f32dfef263aab69f6022d6dc75b945
+    version: 8304cc3906ea0a4a88df089f136b00bd5db377e2
   src/rzv_rtmpose:
     type: git
     url: https://github.com/renesas-rdk/rzv_rtmpose.git
@@ -58,4 +58,4 @@ repositories:
   src/rzv_yolox:
     type: git
     url: https://github.com/renesas-rdk/rzv_yolox.git
-    version: bfd2fc618d43b4cf87be53ba2ea05b730f3166d7
+    version: 56109ef74949773aa279d48901b773f1426723fb

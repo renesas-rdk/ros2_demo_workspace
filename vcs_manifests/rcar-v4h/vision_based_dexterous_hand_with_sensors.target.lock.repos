@@ -2,7 +2,7 @@ repositories:
   src/arm_hand_control:
     type: git
     url: https://github.com/renesas-rdk/arm_hand_control.git
-    version: e7bc3e1bc741b025ae956431b07217f4aeb99ffd
+    version: b3beebe28a9295bece6fbf99d4761f223d2fb7d6
   src/dexhand_utils:
     type: git
     url: https://github.com/renesas-rdk/dexhand_utils.git
@@ -10,7 +10,7 @@ repositories:
   src/foxglove_keypoint_publisher:
     type: git
     url: https://github.com/renesas-rdk/foxglove_keypoint_publisher.git
-    version: 30b52b8c64f2aeca651e7dbe2cfe91b7416f31a8
+    version: e3450f7daab2ce8183b0f470dd21cdfa520f8e25
   src/human_touch_gestures:
     type: git
     url: https://github.com/renesas-rdk/human_touch_gestures.git
@@ -18,11 +18,11 @@ repositories:
   src/inspire_rh56e2_hand:
     type: git
     url: https://github.com/renesas-rdk/inspire_rh56e2_hand.git
-    version: 81bdb56a68b48b098e30f4dd516d0e6243733807
+    version: 0a6f864aff208c2d7609da38d7d7c7f0101f6bb3
   src/inspire_rh56e2_hand_ssc_glove_bringup:
     type: git
     url: https://github.com/renesas-rdk/inspire_rh56e2_hand_ssc_glove_bringup.git
-    version: 6d572237c89c0477f2239ed60209dab420d7380b
+    version: 7f2677ae80b8f525b32abceffbe8ee4c1d42c7ea
   src/rcar_mediapipe_hand:
     type: git
     url: https://github.com/renesas-rdk/rcar_mediapipe_hand.git
@@ -30,7 +30,7 @@ repositories:
   src/rcar_model:
     type: git
     url: https://github.com/renesas-rdk/rcar_model.git
-    version: c47373004c0e5a840bbc8187db7b80f5e3e6b89e
+    version: de25e4ecb671549b490863148cc057b8df7d30f6
   src/rcar_yolox:
     type: git
     url: https://github.com/renesas-rdk/rcar_yolox.git
@@ -38,7 +38,7 @@ repositories:
   src/renesas_demo_dexhand_w_sensors:
     type: git
     url: https://github.com/renesas-rdk/renesas_demo_dexhand_w_sensors.git
-    version: 50bb1e0bd433f309e1abefd9b7cdd49486ab9bf2
+    version: 56a48ccee62a7ec62490628306a2d898dcbb3ccb
   src/renesas_model_utils_ros2:
     type: git
     url: https://github.com/renesas-rdk/renesas_model_utils_ros2.git
@@ -46,4 +46,4 @@ repositories:
   src/renesas_ssc:
     type: git
     url: https://github.com/renesas-rdk/renesas_ssc.git
-    version: d5f0da4e6dcd1b22539c8505e29ff6e508f3e95f
+    version: 0867c6da8db5f6e7d93cb69c7f9114d8d61709d2

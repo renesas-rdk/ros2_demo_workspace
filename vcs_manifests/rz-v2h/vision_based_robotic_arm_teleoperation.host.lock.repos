@@ -2,7 +2,7 @@ repositories:
   src/agilex_piper_arm:
     type: git
     url: https://github.com/renesas-rdk/agilex_piper_arm.git
-    version: d9705de2fcd3ef843a8798fbbadc1c0268d67a80
+    version: dc1112c666451a0f9db108003c5a23b75c12a7da
   src/agilex_piper_mujoco:
     type: git
     url: https://github.com/renesas-rdk/agilex_piper_mujoco.git

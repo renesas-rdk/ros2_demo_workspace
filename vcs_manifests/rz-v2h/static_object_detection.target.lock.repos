@@ -2,7 +2,7 @@ repositories:
   src/foxglove_keypoint_publisher:
     type: git
     url: https://github.com/renesas-rdk/foxglove_keypoint_publisher.git
-    version: 30b52b8c64f2aeca651e7dbe2cfe91b7416f31a8
+    version: e3450f7daab2ce8183b0f470dd21cdfa520f8e25
   src/renesas_model_utils_ros2:
     type: git
     url: https://github.com/renesas-rdk/renesas_model_utils_ros2.git
@@ -14,16 +14,16 @@ repositories:
   src/rzv_model:
     type: git
     url: https://github.com/renesas-rdk/rzv_model.git
-    version: b094772685485620e94fba7316b9bc075518c83c
+    version: 13f0d553677d01694b79c8bdd3264a9de224c940
   src/rzv_object_detection:
     type: git
     url: https://github.com/renesas-rdk/rzv_object_detection.git
-    version: e18c4cd7f185cd2ea2c8541f56de73902003889a
+    version: e3132304cd683b8285db023ec5e2d5ebcec82321
   src/rzv_yolov8:
     type: git
     url: https://github.com/renesas-rdk/rzv_yolov8.git
-    version: 5e45105c925d8cfd92cb0deb318fc0aa62aa99e5
+    version: 92fa0618e1a867162aa217263a098d31ad6d9311
   src/rzv_yolox:
     type: git
     url: https://github.com/renesas-rdk/rzv_yolox.git
-    version: bfd2fc618d43b4cf87be53ba2ea05b730f3166d7
+    version: 56109ef74949773aa279d48901b773f1426723fb

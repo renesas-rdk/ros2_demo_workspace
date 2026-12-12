@@ -2,7 +2,7 @@ repositories:
   src/foxglove_keypoint_publisher:
     type: git
     url: https://github.com/renesas-rdk/foxglove_keypoint_publisher.git
-    version: 30b52b8c64f2aeca651e7dbe2cfe91b7416f31a8
+    version: e3450f7daab2ce8183b0f470dd21cdfa520f8e25
   src/renesas_model_utils_ros2:
     type: git
     url: https://github.com/renesas-rdk/renesas_model_utils_ros2.git
@@ -10,7 +10,7 @@ repositories:
   src/rzv_hrnetv2:
     type: git
     url: https://github.com/renesas-rdk/rzv_hrnetv2.git
-    version: 4c8d80c421511193276d1c529a6c8ab574e031ee
+    version: cf676a70c864ae6f105a1d32e727b8840b2c64d1
   src/rzv_mediapipe:
     type: git
     url: https://github.com/renesas-rdk/rzv_mediapipe.git
@@ -18,11 +18,11 @@ repositories:
   src/rzv_model:
     type: git
     url: https://github.com/renesas-rdk/rzv_model.git
-    version: b094772685485620e94fba7316b9bc075518c83c
+    version: 13f0d553677d01694b79c8bdd3264a9de224c940
   src/rzv_pose_estimation:
     type: git
     url: https://github.com/renesas-rdk/rzv_pose_estimation.git
-    version: 1bea087603f32dfef263aab69f6022d6dc75b945
+    version: 8304cc3906ea0a4a88df089f136b00bd5db377e2
   src/rzv_rtmpose:
     type: git
     url: https://github.com/renesas-rdk/rzv_rtmpose.git
@@ -30,4 +30,4 @@ repositories:
   src/rzv_yolox:
     type: git
     url: https://github.com/renesas-rdk/rzv_yolox.git
-    version: bfd2fc618d43b4cf87be53ba2ea05b730f3166d7
+    version: 56109ef74949773aa279d48901b773f1426723fb

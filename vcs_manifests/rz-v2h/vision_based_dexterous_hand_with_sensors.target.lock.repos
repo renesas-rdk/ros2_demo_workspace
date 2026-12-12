@@ -2,7 +2,7 @@ repositories:
   src/arm_hand_control:
     type: git
     url: https://github.com/renesas-rdk/arm_hand_control.git
-    version: e7bc3e1bc741b025ae956431b07217f4aeb99ffd
+    version: b3beebe28a9295bece6fbf99d4761f223d2fb7d6
   src/dexhand_utils:
     type: git
     url: https://github.com/renesas-rdk/dexhand_utils.git
@@ -10,7 +10,7 @@ repositories:
   src/foxglove_keypoint_publisher:
     type: git
     url: https://github.com/renesas-rdk/foxglove_keypoint_publisher.git
-    version: 30b52b8c64f2aeca651e7dbe2cfe91b7416f31a8
+    version: e3450f7daab2ce8183b0f470dd21cdfa520f8e25
   src/human_touch_gestures:
     type: git
     url: https://github.com/renesas-rdk/human_touch_gestures.git
@@ -18,15 +18,15 @@ repositories:
   src/inspire_rh56e2_hand:
     type: git
     url: https://github.com/renesas-rdk/inspire_rh56e2_hand.git
-    version: 81bdb56a68b48b098e30f4dd516d0e6243733807
+    version: 0a6f864aff208c2d7609da38d7d7c7f0101f6bb3
   src/inspire_rh56e2_hand_ssc_glove_bringup:
     type: git
     url: https://github.com/renesas-rdk/inspire_rh56e2_hand_ssc_glove_bringup.git
-    version: 6d572237c89c0477f2239ed60209dab420d7380b
+    version: 7f2677ae80b8f525b32abceffbe8ee4c1d42c7ea
   src/renesas_demo_dexhand_w_sensors:
     type: git
     url: https://github.com/renesas-rdk/renesas_demo_dexhand_w_sensors.git
-    version: 50bb1e0bd433f309e1abefd9b7cdd49486ab9bf2
+    version: 56a48ccee62a7ec62490628306a2d898dcbb3ccb
   src/renesas_model_utils_ros2:
     type: git
     url: https://github.com/renesas-rdk/renesas_model_utils_ros2.git
@@ -34,7 +34,7 @@ repositories:
   src/renesas_ssc:
     type: git
     url: https://github.com/renesas-rdk/renesas_ssc.git
-    version: d5f0da4e6dcd1b22539c8505e29ff6e508f3e95f
+    version: 0867c6da8db5f6e7d93cb69c7f9114d8d61709d2
   src/ros2_v4l2_camera:
     type: git
     url: https://github.com/renesas-rdk/ros2_v4l2_camera.git
@@ -46,7 +46,7 @@ repositories:
   src/rzv_hrnetv2:
     type: git
     url: https://github.com/renesas-rdk/rzv_hrnetv2.git
-    version: 4c8d80c421511193276d1c529a6c8ab574e031ee
+    version: cf676a70c864ae6f105a1d32e727b8840b2c64d1
   src/rzv_mediapipe:
     type: git
     url: https://github.com/renesas-rdk/rzv_mediapipe.git
@@ -54,11 +54,11 @@ repositories:
   src/rzv_model:
     type: git
     url: https://github.com/renesas-rdk/rzv_model.git
-    version: b094772685485620e94fba7316b9bc075518c83c
+    version: 13f0d553677d01694b79c8bdd3264a9de224c940
   src/rzv_pose_estimation:
     type: git
     url: https://github.com/renesas-rdk/rzv_pose_estimation.git
-    version: 1bea087603f32dfef263aab69f6022d6dc75b945
+    version: 8304cc3906ea0a4a88df089f136b00bd5db377e2
   src/rzv_rtmpose:
     type: git
     url: https://github.com/renesas-rdk/rzv_rtmpose.git
@@ -66,12 +66,12 @@ repositories:
   src/rzv_soft_objects_detection:
     type: git
     url: https://github.com/renesas-rdk/rzv_soft_objects_detection.git
-    version: 65c31d17789f5f240e06a9c9fc0d1cc01fbd6c07
+    version: f01ff6305affc68c650ce3b9a24f8b974c065d04
   src/rzv_yolov8:
     type: git
     url: https://github.com/renesas-rdk/rzv_yolov8.git
-    version: 5e45105c925d8cfd92cb0deb318fc0aa62aa99e5
+    version: 92fa0618e1a867162aa217263a098d31ad6d9311
   src/rzv_yolox:
     type: git
     url: https://github.com/renesas-rdk/rzv_yolox.git
-    version: bfd2fc618d43b4cf87be53ba2ea05b730f3166d7
+    version: 56109ef74949773aa279d48901b773f1426723fb
